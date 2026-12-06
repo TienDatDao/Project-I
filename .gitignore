@@ -29,8 +29,8 @@ Desktop.ini
 .DS_Store
 
 # Dataset & archives (khóa nguồn gốc, không đẩy file nặng)
-data/
 data/archive/
+data/processed/
 *.zip
 *.tar
 *.tar.gz
