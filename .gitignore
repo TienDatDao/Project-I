@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# IDE & OS (Windows / VS Code / PyCharm)
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Dataset & archives (khóa nguồn gốc, không đẩy file nặng)
+data/
+data/archive/
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# Generated labels, caches & splits (nếu muốn giữ danh sách split trên Git thì bỏ dòng splits/)
+data/**/*.cache
+runs/
+weights/
+checkpoints/
+outputs/
+*.pt
+*.pth
+*.onnx
+
+# Demo videos & temporary previews
+*.mp4
+*.avi
+*.mov
+sample_check.jpg
